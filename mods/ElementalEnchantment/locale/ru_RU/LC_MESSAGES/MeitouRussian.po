@@ -1,0 +1,169 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+
+msgid "Enchant"
+msgstr "Зачаровать"
+
+msgid "Choose an element for the selected character"
+msgstr "Выберите элемент для выбранного персонажа"
+
+msgid "Elemental Enchantment"
+msgstr "Стихийное зачарование"
+
+msgid "One level for every element. It grows by landing hits with a main element chosen in the ENCHANTMENT window."
+msgstr "Один уровень для каждого элемента. Растет за счет посадочных попаданий с основным элементом, выбранным в окне ENCHANTMENT."
+
+msgid "Fire: blunt damage"
+msgstr "Огонь: дробящий урон"
+
+msgid "Lightning: armour penetration, attack speed"
+msgstr "Молния: проникновение брони, скорость атаки"
+
+msgid "Wind: attack and block speed"
+msgstr "Ветер: скорость атаки и блокировки"
+
+msgid "Water: cut damage"
+msgstr "Вода: режущий урон"
+
+msgid "Ice: cut damage and bleeding"
+msgstr "Лед: порезать повреждения и кровотечение"
+
+msgid "Landing hits with a main element"
+msgstr "Посадочные попадания с основным элементом"
+
+msgid "Enable Elemental Enchantment"
+msgstr "Позволяет элементарное очарование"
+
+msgid "Elements add to blows and train with use."
+msgstr "Элементы добавляют к ударам и тренируются с использованием."
+
+msgid "Elemental XP multiplier"
+msgstr "Элементарный множитель XP"
+
+msgid "Adjust Elemental XP gain. Aptitudes still apply; 0 stops XP gain."
+msgstr "Настройка элемента XP усиления. Способности все еще применяются; 0 останавливает XP усиление."
+
+msgid "Effect strength (x)"
+msgstr "Сила эффекта (x)"
+
+msgid "0: visuals only; 1: normal; 5: five times. Applies to allies and bosses."
+msgstr "0: только визуальные эффекты; 1: нормально; 5: пять раз. Применяется к союзникам и боссам."
+
+msgid "Weapon trails"
+msgstr "Оружейный след"
+
+msgid "Show weapon trails while attacking."
+msgstr "Покажи следы оружия во время атаки."
+
+msgid "Impact effects"
+msgstr "Воздействие"
+
+msgid "Show elemental bursts on hits from level 40."
+msgstr "Показать элементарные всплески на ударах от уровня 40."
+
+msgid "All elemental aptitudes 100%"
+msgstr "Все элементарные способности 100%"
+
+msgid "All player characters gain elemental experience at 100% speed. Original aptitudes return when disabled."
+msgstr "Все персонажи получают элементный опыт со 100% скоростью. Первоначальные способности возвращаются, когда они становятся инвалидами."
+
+msgid "Recruit ability chance (%)"
+msgstr "Возможность найма персонала (%)"
+
+msgid "Chance for newly recruited characters to have elemental ability. Existing characters are unchanged."
+msgstr "Шанс для новоиспеченных персонажей иметь элементарные способности. Существующие персонажи неизменны."
+
+msgid "Resonance strength (x)"
+msgstr "Сила резонанса (x)"
+
+msgid "Scales resonance bonuses together with the main effect multiplier; combined maximum 5x. 0 disables them."
+msgstr "Масштабные резонансные бонусы вместе с основным мультипликатором эффекта; комбинированный максимум 5х.0 отключает их."
+
+msgid "Device damage reduction (%)"
+msgstr "Уменьшение повреждений устройств (%)"
+
+msgid "A worn ward reduces incoming cut, blunt and pierce damage. 0 disables it, as does effect strength 0."
+msgstr "Изношенная подопечная уменьшает входящий разрез, тупой и пронзительный ущерб. 0 отключает его, как и влияет на прочность 0."
+
+msgid "Device combat effects"
+msgstr "Устройства боевых эффектов"
+
+msgid "Show the ward's elemental effect on hits."
+msgstr "Покажи элементарный эффект подопечного на попадания."
+
+msgid "Enchantment panel scale"
+msgstr "Масштаб панели очарования"
+
+msgid "Resize the enchantment panel and its text. Default: 1.0."
+msgstr "Изменить размер панели очарования и ее текст. По умолчанию: 1.0."
+
+msgid "Blade tint"
+msgstr "Оттенок клинка"
+
+msgid "Also tints the blade in the element's colour (the original shows particles only)."
+msgstr "Также оттеняет лезвие в цвете элемента (оригинал показывает только частицы)."
+
+msgid "No elemental ability"
+msgstr "Нет элементарных способностей"
+
+msgid "ELEMENTAL ENCHANTMENT"
+msgstr "ЭЛЕМЕНТАЛЬНОЕ СОГЛАШЕНИЕ"
+
+msgid "Resonance: use different elements in all three slots"
+msgstr "Резонанс: используйте различные элементы во всех трех слотах"
+
+msgid "3-Element Resonance"
+msgstr "3-элементный резонанс"
+
+msgid "Resonance: off (MCM setting)"
+msgstr "Resonance: Off (настройка MCM)"
+
+msgid "ELEMENTAL MASTER"
+msgstr "ЭЛЕМЕНТАЛЬНЫЙ МАСТЕР"
+
+msgid "HIT GLOW"
+msgstr "Взлетать"
+
+msgid "MAX LEVEL"
+msgstr "Макс Левель"
+
+msgid "Next Level"
+msgstr "Следующий уровень"
+
+msgid "No active element"
+msgstr "Нет активного элемента"
+
+msgid "Select an element above."
+msgstr "Выберите элемент выше."
+
+msgid "Blunt damage"
+msgstr "Дробящий урон"
+
+msgid "Percent of base damage."
+msgstr "Процент повреждений базы."
+
+msgid "Armour penetration"
+msgstr "Проникновение брони"
+
+msgid "Attack / bolt speed"
+msgstr "Атака/скорость болта"
+
+msgid "Attack / block speed"
+msgstr "Скорость атаки / Block Speed"
+
+msgid "Also improves bolt and reload speed."
+msgstr "Также улучшается затвор и скорость перезарядки."
+
+msgid "Cutting damage"
+msgstr "Режущий урон"
+
+msgid "Bleed multiplier"
+msgstr "Множитель кровотечения"
+
+msgid "ENCHANTMENT"
+msgstr "ОСТАВЛЕНИЕ"
+
+

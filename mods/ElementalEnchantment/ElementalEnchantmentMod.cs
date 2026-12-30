@@ -22,6 +22,7 @@ public sealed class ElementalEnchantmentMod : IMod, IModDataPhase
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         Translations.Add(context);
         context.AddSettings(Settings);
         var skill = context.AddSkill(Skill());
